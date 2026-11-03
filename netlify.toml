@@ -40,6 +40,13 @@
   status = 200
   force = true
 
+# perftest-task-monitor  ->  https://gmierz.github.io/perftest-task-monitor/
+[[redirects]]
+  from = "/gh/perftest-task-monitor/*"
+  to = "https://gmierz.github.io/perftest-task-monitor/:splat"
+  status = 200
+  force = true
+
 # nova-compare  ->  https://gmierz.github.io/nova-compare/
 [[redirects]]
   from = "/gh/nova-compare/*"

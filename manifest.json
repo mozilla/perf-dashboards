@@ -47,6 +47,12 @@
       "title": "Performance Regression Tracker",
       "description": "Perf alert regression bugs and how they were resolved, per test, suite, or task.",
       "url": "/gh/perf-regression-tracker/"
+    },
+    {
+      "slug": "perftest-task-monitor",
+      "title": "Perftest Task Monitor",
+      "description": "Pending, running, and recently completed perftest tasks on autoland, mozilla-central, and try.",
+      "url": "/gh/perftest-task-monitor/"
     }
   ]
 }
